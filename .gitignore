@@ -1,0 +1,43 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python caches (if used in notebooks or scripts)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Environment and secrets
+.env
+.env.*
+*.local
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+*.orig
+
+# Database / local data artifacts
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# Power BI / report artifacts
+*.pbix
+*.pbit
+*.tmp.pbix
+
+# Local archives
+*.zip
+*.tar
+*.gz
+*.rar
